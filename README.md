@@ -1,3 +1,4 @@
+[README.md](https://github.com/user-attachments/files/36832737/README.md)
 # Jarvis: macOS Intelligent Automation Assistant
 
 A personal AI assistant bridging Natural Language Processing (LLM) with macOS native system automation. Built to streamline productivity through voice and text commands.
@@ -18,4 +19,7 @@ A personal AI assistant bridging Natural Language Processing (LLM) with macOS na
 1. Clone this repository.
 2. Create a `.env` file and add your `GROQ_API_KEY`.
 3. Install dependencies: `pip install -r requirements.txt`
-4. Run: `streamlit run main.py`
+4. Run: `streamlit run Jarvis.py`
+
+
+> macOS only. Jarvis can run commands and scripts on your computer, so run it locally and do not host it publicly.
