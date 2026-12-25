@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36832737/README.md)
 # Jarvis: macOS Intelligent Automation Assistant
 
 A personal AI assistant bridging Natural Language Processing (LLM) with macOS native system automation. Built to streamline productivity through voice and text commands.
